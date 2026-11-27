@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Flavours of India</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet"/>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Roboto&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      background-image: url('https://i.pinimg.com/originals/6d/79/e6/6d79e62312ae92757667ca1dae5289d9.jpg');
+     background-size: cover;
+      background-attachment: fixed;
+      color: #fff;
+      font-family: 'Roboto', sans-serif;
+    }
+
+    .navbar {
+      background: rgba(0,0,0,0.3);
+    }
+
+    .navbar-brand img {
+      height: 150px;
+      border-radius: 80%;
+    }
+
+    .hero {
+      text-align: center;
+      padding: 2rem;
+      background: rgba(0,0,0,0.3);
+    }
+
+    .hero h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: 5rem;
+      color: #ffeb3b;
+      text-shadow: 1px 1px 2px #000;
+    }
+
+    .dropdown-container {
+      max-width: 500px;
+      margin: 2rem auto;
+      background-color: rgba(255, 255, 255, 0.1);
+      padding: 1rem;
+      border-radius: 1rem;
+      backdrop-filter: blur(5px);
+    }
+
+    .carousel-item img {
+      max-height: 300px;
+      object-fit: cover;
+      width: 40%;
+      border-radius: 3rem;
+    }
+
+    .quote-section {
+      text-align: center;
+      margin: 3rem auto;
+      max-width: 800px;
+      background-color: rgba(0,0,0,0.4);
+      padding: 1.5rem;
+      border-radius: 1rem;
+      font-style: italic;
+      font-size: 1.25rem;
+    }
+
+    .flavors-heading {
+      text-align: center;
+      font-size: 3rem;
+      font-weight: bold;
+      margin: 3rem auto 1rem;
+      color: #ff9800;
+      text-shadow: 2px 2px 6px #000;
+    }
+
+    .history-box {
+      background-color: rgba(0,0,0,0.4);
+      padding: 2rem;
+      border-radius: 1rem;
+      margin: 2rem auto;
+      max-width: 900px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar with Logo -->
+  <nav class="navbar navbar-dark px-3">
+    <a class="navbar-brand mx-auto" href="#">
+      <img src="https://cdn.restaurant.com/partner-images/435659/mainlogo_logo.gif" alt="Logo">
+    </a>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero text-center">
+    <h1>Flavors of India</h1>
+  </section>
+
+  <!-- State Dropdown -->
+  <div class="dropdown-container text-center px-3">
+    <select class="form-select" id="stateSelect" onchange="navigateToState(this.value)" aria-label="Select a state to explore its cuisine">
+      <option disabled selected>Select a State</option>
+      <option value="andhra1.html">Andhra Pradesh</option>
+      <option value="arunachal1.html">Arunachal Pradesh</option>
+      <option value="assam1.html">Assam</option>
+      <option value="bihar1.html">Bihar</option>
+      <option value="chhattisgarh1.html">Chhattisgarh</option>
+      <option value="goa1.html">Goa</option>
+      <option value="gujarat1.html">Gujarat</option>
+      <option value="haryana1.html">Haryana</option>
+      <option value="himachal pradesh1.html">Himachal Pradesh</option>
+<option value="jammu and kashmir1.html">jammu and kashmir</option>
+ <option value="jharkhand1.html">Jharkhand</option>
+      <option value="karnataka1.html">Karnataka</option>
+      <option value="kerala1.html">Kerala</option>
+      <option value="madhaya pradesh2.html">Madhya Pradesh</option>
+      <option value="maharashtra1.html">Maharashtra</option>
+      <option value="manipur2.html">Manipur</option>
+      <option value="meghalaya1.html">Meghalaya</option>
+      <option value="mizoram1.html">Mizoram</option>
+      <option value="nagaland1.html">Nagaland</option>
+      <option value="odisha1.html">Odisha</option>
+      <option value="punjab1.html">Punjab</option>
+      <option value="rajasthan1.html">Rajasthan</option>
+      <option value="sikkim1.html">Sikkim</option>
+      <option value="tamil nadu1.html">Tamil Nadu</option>
+      <option value="telangana1.html">Telangana</option>
+      <option value="tripura1.html">Tripura</option>
+      <option value="uttar pradesh1.html">Uttar Pradesh</option>
+      <option value="uttarakhand1.html">Uttarakhand</option>
+      <option value="west bengal12.html">West Bengal</option>
+    </select>
+  </div>
+
+  <!-- Quotation Slideshow -->
+  <div class="quote-section" id="quoteBox">
+    “Food is our common ground, a universal experience.” — James Beard
+  </div>
+
+  <!-- History Section -->
+  <div class="history-box text-center">
+    <h2 class="text-center mb-5" style="color: #f5e942; font-size: 70px;">History</h2>
+
+    <!-- Food Slideshow -->
+    <div class="container my-4">
+      <div id="foodCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="500">
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <img src="https://tb-static.uber.com/prod/image-proc/processed_images/03769cca2db33b33d2df92f5103126f6/c9252e6c6cd289c588c3381bc77b1dfc.jpeg" class="d-block w-100" alt="food cusine">
+          </div>
+          <div class="carousel-item">
+            <img src="https://www.bakingo.com/blog/wp-content/uploads/2020/04/image-5-1.jpg" class="d-block w-100" alt="rasmalia">
+          </div>
+          <div class="carousel-item">
+            <img src="https://www.chefspencil.com/wp-content/uploads/Dhokla.jpg" class="d-block w-100"alt="dhokla">
+          </div>
+          <div class="carousel-item">
+            <img src="https://www.tripsavvy.com/thmb/L-JZqPy8R7iSa5Drrpz481If4WM=/2121x1414/filters:no_upscale():max_bytes(150000):strip_icc()/GettyImages-469866881-bdc202ffd80e4f5fbd8b3b18efbe7003.jpg" class="d-block w-100" alt="Fragrant biryani with raita">
+          </div>
+        </div>
+      <p class="mt-4">
+        The history of Flavors of India is a rich tapestry woven from ancient traditions, regional diversity, and centuries of cultural exchange. Originating from the Indus Valley and Vedic periods, Indian cuisine evolved with deep Ayurvedic principles and a reverence for seasonal, balanced meals. As invaders and traders like the Mughals, Portuguese, and British arrived, they introduced new ingredients and techniques—like chilies, biryanis, and baking—which blended seamlessly into regional styles. From the coconut-rich dishes of the South to the mustard-infused flavors of the East, the creamy gravies of the North, and the fiery curries of the West, India’s culinary landscape showcases a harmony of spices, flavors, and philosophies. Each region, festival, and community adds its own signature, making Indian food not just diverse but a celebration of history, health, and heritage.
+      </p>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script>
+    function navigateToState(page) {
+      if (page) window.location.href = page;
+    }
+
+    // Rotating quotes
+    const quotes = [
+      "“One cannot think well, love well, sleep well, if one has not dined well.” — Virginia Woolf",
+      "“Cooking is at once child's play and adult joy. And cooking done with care is an act of love.” — Craig Claiborne",
+      "“There is no sincerer love than the love of food.” — George Bernard Shaw",
+      "“Indian food is about creating something sensational using fresh, aromatic spices.”",
+      "“A recipe has no soul. You, as the cook, must bring soul to the recipe.” — Thomas Keller"
+    ];
+    let quoteIndex = 0;
+    setInterval(() => {
+      quoteIndex = (quoteIndex + 1) % quotes.length;
+      document.getElementById('quoteBox').textContent = quotes[quoteIndex];
+    }, 4000);
+  </script>
+
+  <!-- Bootstrap JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
